@@ -1,0 +1,10 @@
+{
+  "name": "claude-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A transparent Anthropic (Claude) API reverse proxy for Cloud Run — reach Claude reliably from a network that can't.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node index.mjs" },
+  "license": "MIT"
+}
